@@ -14,7 +14,7 @@ preserving all existing content. Deploys unchanged via GitHub Pages (CNAME mohsi
 - **Scope:** Full rebuild of index.html. jQuery/Bootstrap/Waypoints dropped from the new page.
 - **Aesthetic:** Dark developer-tech default + light theme, toggle persisted in localStorage,
   respects OS preference on first visit.
-- **Rollback:** old page kept as `index-old.html`. `blog.html`, `.html`, legacy assets untouched.
+- **Rollback:** old page removed. `blog.html` and legacy assets untouched.
 
 ## Content preserved verbatim
 
